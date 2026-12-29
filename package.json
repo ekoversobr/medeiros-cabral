@@ -1,0 +1,15 @@
+{
+  "name": "medeiros-cabral",
+  "private": true,
+  "description": "Medeiros Cabral Construções - Infraestrutura, pavimentação e pré-moldados de concreto em João Pessoa/PB",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "vite build && wrangler deploy"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
+}
