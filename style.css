@@ -314,6 +314,7 @@ p:last-child { margin-bottom: 0; }
 .contato-direto li { padding: 0.4rem 0; font-weight: 500; }
 .contato-direto a { color: var(--red); text-decoration: none; font-weight: 600; }
 .contato-direto a:hover { text-decoration: underline; }
+.contato-horario { color: var(--muted); font-weight: 400; font-size: 0.95rem; margin-top: 0.4rem; }
 
 .form-orcamento {
   background: var(--white);
