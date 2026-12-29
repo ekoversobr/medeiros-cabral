@@ -173,9 +173,9 @@ p:last-child { margin-bottom: 0; }
 .hero {
   position: relative;
   color: #fff;
+  /* A imagem de fundo é definida no main.js (usa o BASE_URL do build, para
+     funcionar tanto na raiz do Cloudflare quanto na subpasta do GitHub Pages). */
   background: var(--ink) center/cover no-repeat;
-  background-image: image-set(url('/assets/galpao-por-do-sol-01.jpg') 1x);
-  background-image: url('/assets/galpao-por-do-sol-01.jpg');
 }
 .hero-overlay {
   position: absolute; inset: 0;

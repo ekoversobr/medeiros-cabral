@@ -1,5 +1,13 @@
 import './site.js';
 
+// Imagem de fundo do hero: montada com o BASE_URL do build, para servir tanto na
+// raiz (Cloudflare) quanto numa subpasta (GitHub Pages: /medeiros-cabral/).
+const hero = document.querySelector('.hero');
+if (hero) {
+  const base = import.meta.env.BASE_URL || '/';
+  hero.style.backgroundImage = `url(${base}assets/galpao-por-do-sol-01.jpg)`;
+}
+
 // Avisos temporários (data-hide-after="AAAA-MM-DD"): somem sozinhos após a data.
 document.querySelectorAll('[data-hide-after]').forEach((notice) => {
   if (Date.now() >= Date.parse(notice.dataset.hideAfter)) notice.remove();
